@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek quota",
+    "description": "Adds a DeepSeek balance badge beside the model selector, a one-line readout under the composer, and a details panel. The panel shows total, topped-up, and granted balance, today's consumption, this conversation's cost, and links to top-up, usage, and billing. Balance comes from the DeepSeek API key you saved in Settings → Models. Today's consumption comes from the official platform data through your DeepSeek account sign-in, so nothing has to be pasted; only while signed out does the panel offer a fallback token field and estimate from the balance change. This conversation's cost prices every assistant message in the session log with the published DeepSeek price table, so it also counts messages sent before the plugin was installed. Requests go only to api.deepseek.com and platform.deepseek.com, and a pasted token is stored in the harness credential store on this machine. Turning the plugin off removes the badge, the readout, the panel, and its three local routes."
+  }
+}

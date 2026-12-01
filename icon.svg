@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" xmlns="http://www.w3.org/2000/svg">
+  <!-- A stack of three coins: the DeepSeek balance this plugin reports. -->
+  <ellipse cx="18" cy="24.8" rx="8.6" ry="3.2" fill="#2E4FA6"/>
+  <rect x="9.4" y="21.2" width="17.2" height="3.6" fill="#2E4FA6"/>
+  <ellipse cx="18" cy="21.2" rx="8.6" ry="3.2" fill="#5B7FD0"/>
+
+  <ellipse cx="18" cy="19.8" rx="8.6" ry="3.2" fill="#365AB4"/>
+  <rect x="9.4" y="16.2" width="17.2" height="3.6" fill="#365AB4"/>
+  <ellipse cx="18" cy="16.2" rx="8.6" ry="3.2" fill="#6488D8"/>
+
+  <ellipse cx="18" cy="14.8" rx="8.6" ry="3.2" fill="#3F63BE"/>
+  <rect x="9.4" y="11.2" width="17.2" height="3.6" fill="#3F63BE"/>
+  <ellipse cx="18" cy="11.2" rx="8.6" ry="3.2" fill="#6E8FDC"/>
+</svg>
